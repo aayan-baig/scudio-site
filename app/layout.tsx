@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -7,10 +7,24 @@ export const metadata: Metadata = {
     default: "Scudio",
     template: "%s | Scudio",
   },
-  description: "Your academic journey, all in one place.",
+  description:
+    "Organize your academic records, achievements, projects, experiences, and portfolio in one place.",
   alternates: {
     canonical: "/",
   },
+  openGraph: {
+    title: "Scudio",
+    description: "Your academic journey, all in one place.",
+    url: "https://www.scudio.org",
+    siteName: "Scudio",
+    type: "website",
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#f6f5f1",
 };
 
 export default function RootLayout({
