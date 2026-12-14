@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Scudio Marketing Website
 
-## Getting Started
+The official public website for [Scudio](https://www.scudio.org), a product by Novoken.
 
-First, run the development server:
+Scudio helps students capture, organize, understand, and preserve their educational journey.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
+## Technology
+
+- Next.js App Router
+- React
+- TypeScript
+- CSS
+- pnpm
+- Node.js
+
+## Local Development
+
+Use the Node.js version specified in `.node-version` and the pnpm version specified in `package.json`.
+
+```sh
+pnpm install --frozen-lockfile
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Quality Checks
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```sh
+pnpm check
+pnpm audit --prod
+```
 
-## Learn More
+The quality gate includes TypeScript, ESLint, and the production build.
 
-To learn more about Next.js, take a look at the following resources:
+## Public Routes
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Route | Purpose |
+|---|---|
+| `/` | Product overview and downloads |
+| `/support` | Product support |
+| `/contact` | Contact information |
+| `/robots.txt` | Search engine crawling |
+| `/sitemap.xml` | Search engine discovery |
+| `/opengraph-image` | Social sharing preview |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deployment
 
-## Deploy on Vercel
+The website is deployed through Vercel.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Production domain: https://www.scudio.org
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```sh
+pnpm build
+```
+
+The `main` branch is the production deployment branch.
+
+## Security and Privacy
+
+Security headers are configured in `next.config.ts`.
+
+Content Security Policy is currently in report-only mode.
+
+The website does not use analytics, tracking, cookies, or third-party scripts.
+
+## Maintenance
+
+- Use American English.
+- Preserve Scudio's brand identity.
+- Use genuine application screenshots and official store badges.
+- Keep product information, download links, and SEO metadata accurate.
+- Do not advertise unreleased functionality.
+- Verify dependency compatibility before upgrading.
+
+## Copyright
+
+© 2026 Aayan Baig. All rights reserved.
+
+A product by Novoken.
