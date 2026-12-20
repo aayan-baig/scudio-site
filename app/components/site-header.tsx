@@ -3,7 +3,7 @@ import Link from "next/link";
 
 import { APP_URL } from "@/app/lib/site";
 
-export type PublicPath = "/" | "/support" | "/contact";
+export type PublicPath = "/" | "/support" | "/contact" | "/privacy" | "/terms";
 
 type SiteHeaderProps = {
   currentPath?: PublicPath;
@@ -13,6 +13,8 @@ const navigation: Array<{ href: PublicPath; label: string }> = [
   { href: "/", label: "Home" },
   { href: "/support", label: "Support" },
   { href: "/contact", label: "Contact" },
+  { href: "/privacy", label: "Privacy" },
+  { href: "/terms", label: "Terms" },
 ];
 
 export function SiteHeader({ currentPath }: SiteHeaderProps) {

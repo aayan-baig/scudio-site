@@ -110,11 +110,12 @@ const organizationJsonLd = {
   name: "Novoken",
   url: SITE_URL,
   description:
-    "Novoken is the unregistered brand under which Aayan Baig owns and operates Scudio in India.",
+    "Scudio is a product of Novoken, an unincorporated operating brand in India.",
   logo: `${SITE_URL}/icon.png`,
-  founder: {
-    "@type": "Person",
-    name: "Aayan Baig",
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "Privacy and grievance",
+    email: "privacy@novoken.net",
   },
   sameAs: [APP_STORE_URL, GOOGLE_PLAY_URL],
 };

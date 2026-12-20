@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import legalContent from "./legal-content.json";
 
 export const SITE_URL = "https://www.scudio.org";
 export const APP_URL = "https://app.scudio.org";
@@ -6,9 +7,9 @@ export const APP_STORE_URL =
   "https://apps.apple.com/us/app/scudio/id6837644066";
 export const GOOGLE_PLAY_URL =
   "https://play.google.com/store/apps/details?id=org.scudio.app";
-export const PRIVACY_URL = `${APP_URL}/privacy`;
-export const TERMS_URL = `${APP_URL}/terms`;
-export const DELETE_ACCOUNT_URL = `${APP_URL}/delete-account`;
+export const PRIVACY_URL = legalContent.urls.privacy;
+export const TERMS_URL = legalContent.urls.terms;
+export const DELETE_ACCOUNT_URL = legalContent.urls.deletion;
 export const SUPPORT_EMAIL = "connect@novoken.net";
 export const APP_STORE_ID = "6837644066";
 export const ANDROID_PACKAGE = "org.scudio.app";
@@ -23,7 +24,7 @@ type PageMetadataOptions = {
   title: string;
   socialTitle: string;
   description: string;
-  path: "/" | "/support" | "/contact";
+  path: "/" | "/support" | "/contact" | "/privacy" | "/terms";
   absoluteTitle?: boolean;
 };
 

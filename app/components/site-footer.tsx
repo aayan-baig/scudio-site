@@ -1,10 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import {
-  PRIVACY_URL,
-  TERMS_URL,
-} from "@/app/lib/site";
 import type { PublicPath } from "@/app/components/site-header";
 
 type SiteFooterProps = {
@@ -45,13 +41,13 @@ export function SiteFooter({ currentPath }: SiteFooterProps) {
         >
           Contact
         </Link>
-        <a href={PRIVACY_URL}>Privacy</a>
-        <a href={TERMS_URL}>Terms</a>
+        <Link href="/privacy" aria-current={currentPath === "/privacy" ? "page" : undefined}>Privacy</Link>
+        <Link href="/terms" aria-current={currentPath === "/terms" ? "page" : undefined}>Terms</Link>
       </nav>
 
       <p className="operator-note">
-        Scudio is personally owned and operated by Aayan Baig in India under
-        Novoken, an unregistered brand.
+        Scudio is operated under Novoken, an unincorporated brand in India.
+        Grievance Officer: Aayan Baig.
       </p>
     </footer>
   );

@@ -31,7 +31,7 @@ pnpm check
 pnpm audit --prod
 ```
 
-The quality gate includes TypeScript, ESLint, and the production build.
+The quality gate includes TypeScript, ESLint, the production build and legal-page regression checks.
 
 ## Public Routes
 
@@ -40,9 +40,24 @@ The quality gate includes TypeScript, ESLint, and the production build.
 | `/` | Product overview and downloads |
 | `/support` | Product support |
 | `/contact` | Contact information |
+| `/privacy` | Canonical Privacy Policy |
+| `/terms` | Canonical Terms of Service |
 | `/robots.txt` | Search engine crawling |
 | `/sitemap.xml` | Search engine discovery |
 | `/opengraph-image` | Social sharing preview |
+
+## Legal publication
+
+The app repository owns the text and required versions in `packages/shared/src/privacy-policy.json`, `terms-content.mjs` and `legal.js`. The checked-in `app/lib/legal-content.json` is a generated publication artifact. Do not edit it by hand. Website deployment is independent and uses only this artifact.
+
+After owner approval of the content and actual effective date, run from the app repository (adjust the destination for your checkout):
+
+```powershell
+node scripts/export-legal-content.mjs C:\Users\Aayan\Desktop\scudio-site\app\lib\legal-content.json
+node scripts/export-legal-content.mjs C:\Users\Aayan\Desktop\scudio-site\app\lib\legal-content.json --check
+```
+
+Run `pnpm check` here, then publish and verify both public pages before releasing the matching application/API consent version. Keep the account-deletion destination on the app domain. The application repository owns redirects from the legacy app legal routes. Production Nova activation requires separate owner authorization and runtime privacy checks.
 
 ## Deployment
 

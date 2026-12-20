@@ -1,0 +1,254 @@
+{
+  "generatedFrom": "scudio/packages/shared (scripts/export-legal-content.mjs)",
+  "urls": {
+    "privacy": "https://www.scudio.org/privacy",
+    "terms": "https://www.scudio.org/terms",
+    "deletion": "https://app.scudio.org/delete-account"
+  },
+  "versions": {
+    "termsVersion": "2026-12-20",
+    "privacyVersion": "2026-12-20"
+  },
+  "privacy": {
+    "title": "Scudio Privacy Policy",
+    "status": "ready",
+    "updated": "20 December 2026",
+    "effectiveDate": "2026-12-20",
+    "operator": "Novoken, an unincorporated operating brand in India",
+    "privacyContact": "privacy@novoken.net",
+    "blockers": [],
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Scope and operator",
+        "paragraphs": [
+          "This notice explains how Scudio handles information in its student workspace, Android and iOS apps, web app, public website and public sharing pages. Scudio stores and reads documents, organizes academic records, and creates profiles and portfolios. This notice also covers invited contributors and people who view shared content.",
+          "Scudio is a product of Novoken, an operating brand in India that is not incorporated. An individual acting under the Novoken brand is responsible for providing the service and handling personal information. Aayan Baig is the Grievance Officer and can be contacted at privacy@novoken.net about personal information, a grievance or details of the responsible operator."
+        ]
+      },
+      {
+        "id": "account",
+        "title": "2. Account and profile information",
+        "paragraphs": [
+          "When you register, Scudio receives your first and last name, optional middle name, email address, password and selected account type. It assigns a username and account identifiers and records verification and security status. When you accept the Terms of Service and this Privacy Policy, Scudio records your account ID, the versions you accepted and the time of acceptance. Passwords are stored as hashes, not as readable passwords. Scudio also processes sign-in sessions, linked sign-in accounts, verification and recovery information, and optional authenticator and recovery codes.",
+          "After registration, new student setup requires date of birth, country, institution and education stage. Your profile can also include a preferred name, skills, interests, academic history and guardian contact or relationship information. If you choose Google sign-in, Scudio receives information Google supplies, such as your name, email address, account identifier and available profile image. Scudio does not receive your Google password or access to your mailbox through sign-in. Google handles its part of sign-in under its own terms.",
+          "The current service verifies accounts by email. The software also supports phone numbers and optional phone verification, but the current email-only setup does not require SMS verification. If phone verification is enabled and you use it, the configured message provider processes your number and verification message."
+        ]
+      },
+      {
+        "id": "documents",
+        "title": "3. Documents and workspace content",
+        "paragraphs": [
+          "Scudio stores photographs and documents you choose to capture or upload, their original filenames, file types and sizes, checks used to verify that files have not changed, and upload and processing status. These may include results, certificates, awards, projects, research and other documents. Files can contain information about you or other people, including names, signatures, contact details, identifiers or sensitive information. Original files may contain embedded information, such as camera or location details. Scudio preserves originals; it does not promise to remove that information.",
+          "Scudio also stores the details you enter, approve or correct: titles, categories, descriptions, organizations, dates, tags, links, visibility choices, academic years, subjects, marks or grades, opportunities and application status, portfolio selections and document-generation settings. Information read from documents, the source supporting it, processing results, corrections and record history may remain with the record. Upload another person's confidential information only if you are entitled to do so. You retain ownership of your documents and other content."
+        ]
+      },
+      {
+        "id": "permissions",
+        "title": "4. Camera, selected files and local storage",
+        "paragraphs": [
+          "The mobile app asks for camera access when you choose to take a photograph. It uses the available photo or file picker to access items you select; it does not ask to upload your entire photo library or address book. You can decline permissions or change them in device settings. Manual entry and other supported selection methods remain available where applicable.",
+          "The app or browser keeps recovery copies of selected originals, separated by account, so interrupted uploads can resume. A recovery copy is removed after Scudio confirms the required original was saved, or you explicitly discard it. Sign-in information is kept in browser cookies or the device's secure storage. Previews, downloads and generated PDFs may create temporary or saved files. Signing out does not necessarily remove pending originals, downloads or copies shared through other apps. Device and browser protections do not mean Scudio separately encrypts every local file.",
+          "The app does not use device GPS, record audio, import your address book or use advertising identifiers in the current implementation. A location you enter or information already inside a file is different from using device location services."
+        ]
+      },
+      {
+        "id": "reading",
+        "title": "5. Document reading and automated organization",
+        "paragraphs": [
+          "When document processing is enabled in your privacy settings, Scudio reads supported uploads using reliable PDF text or optical character recognition (OCR) on Scudio-controlled AWS infrastructure. Enhanced document understanding uses Amazon Nova 2 Lite through Amazon Bedrock when available. Before sending personal information to this third-party AI service, Scudio requires acceptance of the current policy and a separate, explicit permission in Settings.",
+          "Scudio sends relevant recognized text and layout information, and limited page images when needed, to identify the kind of document and organize supported details such as institutions, dates, qualifications, subjects, grades and achievements. These inputs can contain personal information from the document, including information about other people. Scudio limits the information and amount sent. It does not give the model access to your account, credentials, database, private file storage or external tools. See sections 8 and 15 for provider retention and processing locations.",
+          "Scudio validates suggested details against document evidence, saves supported information automatically and asks you to review materially uncertain details. Automated reading may be incomplete or wrong. You can correct or remove saved details; the original remains available and your corrections are protected. If reading fails, you can enter details manually. You can decline enhanced reading or turn it off in Settings and continue using ordinary document reading and your private workspace. You can also turn off all optional document reading. Withdrawal stops new enhanced reading requests; it cannot undo processing that has already taken place or automatically delete saved information.",
+          "Scudio does not use your documents to train a shared model. Correction history supports checking sources and limited formatting improvements within your account. An earlier policy receipt, ordinary reading preference or guardian invitation does not authorize Bedrock processing. Other permitted document reading and manual organization remain available without enhanced reading permission."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "6. How information is used",
+        "paragraphs": [
+          "Scudio uses information to create and secure accounts, verify access and support recovery; store, scan, read, organize and find documents; display academic records; create requested portfolios and PDFs; handle contributor invitations and student review; deliver enabled notifications; enforce ownership and sharing choices; prevent abuse and manage usage limits; and investigate errors and recover the service.",
+          "We process information to provide the functions you request and protect the service. Where applicable law requires consent or another legal condition, it must be met separately from a device permission or age declaration. You can decline supported optional processing, change preferences, stop sharing or request deletion. An updated privacy notice is not permission to use private documents for unrelated purposes."
+        ]
+      },
+      {
+        "id": "technical",
+        "title": "7. Technical and security information",
+        "paragraphs": [
+          "Scudio and its infrastructure process IP addresses, browser or device software information, account and session identifiers, request identifiers, the page or function requested, response status and timing, security events, usage-limit counters and document-processing errors. Share-access history records successful access and its time. This information supports account security, access controls, service delivery and reliability.",
+          "Application logs are configured to hide authentication cookies, authorization and private sharing headers, and to leave URL query strings out of ordinary request logs. Processing diagnostics are designed not to include document text. These controls do not make all logs anonymous or guarantee that provider logs contain no personal information. The current app has no advertising SDK, separate product-analytics SDK or dedicated crash-reporting integration. Operational logging and monitoring still occur."
+        ]
+      },
+      {
+        "id": "providers",
+        "title": "8. Hosting and service providers",
+        "paragraphs": [
+          "Amazon Web Services (AWS) hosts Scudio's application and database infrastructure, private files, backups and operational logs. Database, caching, malware scanning and initial document reading run within Scudio-controlled infrastructure. Amazon Bedrock provides the optional enhanced document understanding described in section 5. Cloudflare hosts the web app and provides network connectivity and encrypted public access for requests and uploads. Vercel hosts the public website. These providers process information needed to deliver and protect the service.",
+          "Scudio requires the Amazon Bedrock no-retention setting and disables model-content invocation logging for enhanced document understanding. Under AWS's documented no-retention mode, request inputs and outputs are not written to durable storage, subject to the AWS Service Terms exception for content flagged by automated systems as potential child sexual abuse material. Operational usage and security metadata may still be retained. Scudio verifies the configured controls before inference and skips enhanced reading if they cannot be confirmed. The original documents and validated record details Scudio itself saves remain subject to section 12.",
+          "Amazon Simple Email Service (Amazon SES) sends account verification, password recovery, account-deletion verification and essential security emails. Brevo sends Parent Access invitation emails and optional workspace updates. These services process the recipient's email address and the message needed for delivery. Account messages may contain a time-limited link or code. Optional updates direct you to the signed-in app. Your email provider also handles delivery.",
+          "You can choose Google sign-in or use Sign in with Apple on iOS when available. With Apple sign-in, Scudio receives an Apple account identifier, the verified email address Apple shares (which may be a private relay address), and the name you choose to share when first connecting. Scudio keeps an encrypted Apple credential to revoke access when disconnecting Apple or deleting your Scudio account. Apple handles its part of sign-in under its own terms. SMS verification is off. When push notifications are available, you can turn them on in the mobile app. Scudio stores a push token, the device platform and app project, and associates the registration with your signed-in account and session. Expo processes the delivery registration and sends alerts through Apple Push Notification service on iOS or Firebase Cloud Messaging on Android. Firebase Cloud Messaging uses a per-installation identifier on Android. Push alerts use generic wording and open the signed-in notifications inbox. They do not include filenames, marks, document contents or private record details. Providers handle delivery data under their own retention practices.",
+          "Running open-source software does not give its publishers your documents. App-store, development and build-service accounts do not by themselves give access to production student documents. Providers operate under their applicable terms; their own processing locations and retention may differ from Scudio's."
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "9. Sharing and public visibility",
+        "paragraphs": [
+          "Records and profiles are private by default. You can choose supported public profile or portfolio visibility, select records, create expiring sharing links and revoke access. Publication and downloads remain subject to ownership, selection and safety controls. Someone with a valid sharing link may be able to view the authorized content without a Scudio account. Keep private sharing links confidential.",
+          "Published or shared content may be seen by recipients, people they forward it to, and search engines where allowed. Revocation stops future access through Scudio but cannot erase screenshots, downloads or copies already obtained. Using your device's share menu sends the selected file or link to the app or recipient you choose, under that service's practices.",
+          "Invited contributors provide verified account/email information and documents for student review. Students can accept or reject submissions; supported withdrawal and revocation controls also apply. An invitation does not grant access to a student's private Vault. Parent or guardian account and relationship information may be stored, but Parent Access is not enabled in the current production setup and relationship information is not legally verified consent."
+        ]
+      },
+      {
+        "id": "notifications",
+        "title": "10. Communications and preferences",
+        "paragraphs": [
+          "You can change notification and document-processing preferences in Scudio Settings. You can also control push permissions in your device settings. Turning off push on a device stops future delivery through that registration once the change reaches Scudio. Signing out ends delivery for that session once revocation is processed. Another device you have enrolled can still receive alerts. Turning off push leaves the in-app inbox and email preferences available. Optional preferences do not stop verification, recovery or essential security emails. Scudio keeps delivery status and retry information to operate the service and avoid duplicate notifications.",
+          "If a delivery service is unavailable, Scudio may try again within its limits or show a failure. A provider accepting a message does not prove you received or read it. Scudio does not currently use these channels for advertising or promotional messaging."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "11. Cookies and similar technologies",
+        "paragraphs": [
+          "The web app uses cookies and browser storage for sign-in, requested functions and recovery of interrupted uploads. It caches public app files for supported recovery, not private API responses as public files. The native app uses device secure storage to restore sessions. Your operating system may also keep file or notification information.",
+          "You can manage cookies and site storage in your browser, and permissions in device settings. Clearing storage can sign you out or remove a local original that has not yet been confirmed as saved. Scudio has no advertising-cookie or cross-site tracking SDK integration. Cloudflare, sign-in providers and other enabled services may use their own necessary technologies under their notices and terms.",
+          "The deletion-status page can keep a private status receipt in this browser tab until completion or the tab closes. The native app can keep it in secure storage to check progress after sign-out. The receipt only allows a generic deletion-status check; it cannot initiate deletion or reveal documents."
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "12. Retention, record deletion and backups",
+        "paragraphs": [
+          "Scudio keeps workspace information to provide your account and requested functions until you delete it or confirm account deletion. You can delete individual records without deleting your account. After verified account deletion starts, access is disabled and outstanding work is stopped or allowed to finish safely. Scudio removes the live account, credentials, owned records, information read from documents, notifications, sharing permissions and files stored for the account, including identifiable older stored copies and deletion markers. Deletion happens in the background. If interrupted, Scudio will try again. A request is not completed deletion: use your private status receipt to check progress.",
+          "Scudio removes live push registrations and associated delivery records when it deletes your account. Turning off push also prevents new delivery through the affected registration. Account deletion cannot retrieve alerts already delivered or immediately erase copies held by delivery providers or in backups.",
+          "Another student keeps an accepted document they own even if you contributed it. Your contributor account reference is removed or replaced with a non-login Deleted contributor identity. Scudio cannot remotely erase gallery originals, downloads, recipient copies or device backups. The initiating app attempts to remove accessible pending recovery copies for your account; offline devices and other local copies remain subject to device controls.",
+          "Hourly backups become eligible for removal after two days; if they become older stored copies, those copies become eligible after a further two days. Daily backups use fourteen days for each of those stages. New scheduled recovery snapshots become eligible after fourteen days. Some older recovery points are preserved until they can safely be retired. Removal is not instantaneous when a retention period ends. Backups are for recovery, not ordinary account access. Separate deletion records prevent a deleted account from becoming active again if an older backup is restored.",
+          "Sanitized operational and security logs have a 180-day retention setting in Scudio's AWS logging service in India, for investigating security incidents and meeting applicable reporting requirements. They become eligible for removal after that period; this is not an exact deletion deadline. Account-linked authentication and document-processing histories in the live database are removed with the account, rather than kept under this log policy.",
+          "Minimal account and deletion-request identifiers and completion status are kept separately while an older backup could be restored, to prevent deleted accounts from returning. These records contain no name, email, credentials, document text or files. The private status receipt is different from a short-lived verification code. If ownership of a historical file copy cannot be established, Scudio does not guess and risk deleting another person's file. The existing storage rule makes older file versions eligible for removal thirty days after they become older versions. That rule does not automatically delete a current original after thirty days."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "13. Access, correction and deletion",
+        "paragraphs": [
+          "You can view records, correct supported profile and record fields, inspect available history, download originals, generate supported PDFs, delete individual records, revoke sharing, and manage sessions and privacy preferences. A portfolio PDF or individual download is not a complete export of all account records or security history.",
+          "To erase your account, open Settings, choose Delete account, request an email code and explicitly confirm. The code verifies access to your current account email. You can cancel only before deletion processing starts. Keep the private receipt sent by email to check progress after sign-out. Completion is reported only after live account data and files known to belong to the account, including their stored versions, have been removed. Backups, security logs, deletion-protection records and independently held copies are treated separately as explained above. Instructions and status checks are at https://app.scudio.org/delete-account. If you cannot access the app, email privacy@novoken.net; ownership must still be verified. Emailing a request, signing out, disconnecting Google or deleting one record does not complete account deletion. Deleting Scudio does not delete your independent Google or other service account.",
+          "Depending on applicable law, you may have rights to access, correct or erase information, restrict processing, receive a portable copy, withdraw consent, nominate someone or complain to an authority. The scope, commencement and exceptions depend on the law and circumstances. Contact Aayan Baig at privacy@novoken.net for privacy requests or grievances. We verify ownership before disclosing or erasing account information, request only what is reasonably needed for verification, and respond within any applicable legal time limit. This notice does not promise an immediate or fixed deletion deadline."
+        ]
+      },
+      {
+        "id": "children",
+        "title": "14. Students of all ages, children and guardians",
+        "paragraphs": [
+          "Scudio supports students of all ages, including children, teenagers and adults. You do not have to declare adulthood to register, sign in, use your workspace or request deletion. New student setup asks for your date of birth to apply age-related privacy and sharing protections. Existing accounts and documents are not reset because of age.",
+          "Children may have additional legal protections. Where applicable law requires verified parental or guardian consent before particular processing, it must be obtained before that processing. An email verification, age declaration, guardian contact, invitation or Parent Access account does not by itself establish that consent. Scudio does not claim that relationship fields provide a general legally verified parental-consent service.",
+          "Parents or lawful guardians can contact privacy@novoken.net about a child's information or request access, correction or deletion. Identity, authority and the scope of a request must be verified before private information is disclosed or removed. Do not send identity documents, passwords or private child documents in an initial email. Parent Access is not enabled in the current production setup; this notice does not grant guardians access to a student's Vault.",
+          "Sharing is optional. The child-sharing safeguard requires trusted verification of adult identity, age and guardian authority, followed by explicit guardian approval. An invitation or checkbox is insufficient. Verification-provider onboarding is not complete, so this verified sharing-approval route is not currently available. Private student workspaces remain available. Where approved verification becomes available, a receipt will establish verification, not consent by itself; permissions must be chosen separately and can be withdrawn. This does not claim an unimplemented general statutory consent service is operational.",
+          "Enhanced document reading through Bedrock is available only to student accounts whose saved birth date indicates adulthood and which have no recorded child classification, after their separate explicit permission. Children and accounts of unknown age can use the private workspace and ordinary permitted reading. Scudio does not currently offer a verified guardian permission route for Bedrock. If one is introduced, applicable legal and platform requirements must be met before processing a child's information through this service."
+        ]
+      },
+      {
+        "id": "international",
+        "title": "15. Processing locations and international transfers",
+        "paragraphs": [
+          "Scudio's selected AWS storage and application infrastructure is in Mumbai, India. When enhanced document understanding is enabled, requests to Amazon Bedrock use a global inference profile. The relevant document text, layout and any page images sent for inference may be processed in supported commercial AWS Regions worldwide, including outside India. The set of supported Regions can change. Requests are encrypted in transit. Scudio does not promise India-only processing. Cloudflare's network, website hosting, email, sign-in and notification providers may also process information elsewhere. Users and chosen recipients may access or save information from other countries.",
+          "Scudio operates from India and initially intends public availability in India. This is not a guarantee that providers process information only in India, or a claim that every foreign privacy law applies. Applicable legal conditions on transfers must still be met. Contact privacy@novoken.net about relevant providers and safeguards."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "16. Security",
+        "paragraphs": [
+          "Scudio uses authenticated access, ownership and sharing checks, HTTPS for public connections, private file storage with configured encryption, checks for file changes, malware scanning, usage and processing limits, protected temporary files, session controls and optional authenticator-based security. Authorized personnel and service providers may need access to run, protect or recover the service.",
+          "These measures are not end-to-end encryption, independent certification or a guarantee against every security incident or unsafe upload. No system is risk-free. Protect your account, recovery codes and sharing links, and consider a document's sensitivity before uploading or publishing it."
+        ]
+      },
+      {
+        "id": "changes-contact",
+        "title": "17. Changes and contact",
+        "paragraphs": [
+          "We may update this notice when practices or legal requirements change. The effective and last-updated dates identify the current notice. Material changes will be communicated as required, and any newly required consent obtained before the affected processing. An update is not retrospective permission to use private documents for unrelated purposes. The current Privacy Policy is available at https://www.scudio.org/privacy and the Terms of Service at https://www.scudio.org/terms.",
+          "Grievance Officer: Aayan Baig. Privacy and grievance contact: privacy@novoken.net. Explain your request without sending passwords, recovery codes, private sharing links or unnecessary document copies. You can request access, correction, deletion, withdrawal of optional processing permission or resolution of a privacy grievance. Scudio will acknowledge and address grievances within applicable legal time limits, including the one-month grievance period where required, after verifying authority where necessary. You may approach the appropriate authority where applicable law provides that right. A request alone does not prove account ownership or completed deletion."
+        ]
+      },
+      {
+        "id": "sharing-rules",
+        "title": "18. Sharing rules and safety reports",
+        "paragraphs": [
+          "Share only information you are entitled to share. Do not publish identity documents, passwords, another person's private information without permission, harassment, fraud, threats, hateful or sexually explicit material, exploitation or child-abuse material. Scudio does not permit sexual content or child exploitation, including as incidental content. Private storage remains private unless you authorize a supported disclosure.",
+          "Before sharing, read and accept the safety rules. Recipients may copy shared information. Signed-in viewers can report content or users, block an author in their viewing preferences, and remove blocks in Settings. Blocking changes that viewer's experience; it does not remove a public portfolio from the open web. Public document requests remain anonymous; private block preferences are checked separately.",
+          "Safety reports contain a reason, account references, the type of content reported and review status, not document text, OCR text, attachments or private sharing tokens. The operator reviews reports; reporting does not automatically delete content. Moderation may restrict publication while preserving private documents and account access. For urgent child-safety or privacy concerns, contact privacy@novoken.net without unnecessary child information or private access tokens."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Scudio Terms of Service",
+    "status": "ready",
+    "effectiveDate": "2026-12-20",
+    "updated": "20 December 2026",
+    "operator": "Novoken, an unincorporated operating brand in India",
+    "privacyContact": "privacy@novoken.net",
+    "blockers": [],
+    "sections": [
+      {
+        "id": "account",
+        "title": "1. Your account",
+        "paragraphs": [
+          "These terms apply to the Scudio student workspace, mobile apps and sharing features. Scudio is a product of Novoken, an unincorporated operating brand in India. These terms are between you and the individual responsible for providing Scudio under the Novoken brand. You can contact the responsible operator through the Grievance Officer, Aayan Baig, at privacy@novoken.net.",
+          "Use accurate account information, protect your sign-in details, and report suspected unauthorized access. If you need a parent or guardian’s permission to use the service or enter into these terms, obtain it first. Additional safeguards can apply to sharing by younger users."
+        ]
+      },
+      {
+        "id": "acceptable-use",
+        "title": "2. Acceptable use",
+        "paragraphs": [
+          "Use Scudio lawfully and respect others’ privacy and rights. Do not impersonate someone, submit fraudulent records, harass others, upload malicious files, or access another person’s account or records without permission. Do not bypass security or sharing controls or disrupt the service."
+        ]
+      },
+      {
+        "id": "content",
+        "title": "3. Content and documents",
+        "paragraphs": [
+          "You retain ownership of your content. Upload only material you are entitled to use and have permission to share where necessary. You give Scudio permission to store, process, display and deliver your content as needed to provide the features you use, according to your choices and the Privacy Policy.",
+          "Keep your own copies of important documents. Review imported details and generated PDFs before relying on or sharing them. Scudio organizes your material and suggests details. Your school or other issuing organization remains the source for official records."
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "4. Sharing and public links",
+        "paragraphs": [
+          "Check the content, recipients and visibility before sharing a record, portfolio or profile. People with access may copy or forward what they receive. Turning off public visibility or revoking a link limits future access through Scudio. Copies already made by others may remain."
+        ]
+      },
+      {
+        "id": "availability",
+        "title": "5. Availability and changes",
+        "paragraphs": [
+          "We may update features, change these terms or interrupt service for maintenance, security or reliability. We will make updated terms available and may ask you to accept them before continuing where required."
+        ]
+      },
+      {
+        "id": "termination",
+        "title": "6. Closing or restricting an account",
+        "paragraphs": [
+          "You can stop using Scudio and request account deletion. The Privacy Policy describes deletion and retention. We may restrict or suspend access when reasonably needed to address misuse, protect users or the service, or comply with a legal requirement."
+        ]
+      },
+      {
+        "id": "intellectual-property",
+        "title": "7. Intellectual property",
+        "paragraphs": [
+          "The Scudio software, design and branding belong to their respective rights holders. You may use the service for its intended purpose. These terms do not transfer ownership of the software or give permission to use Scudio’s branding."
+        ]
+      },
+      {
+        "id": "limitations",
+        "title": "8. Service limitations",
+        "paragraphs": [
+          "To the extent permitted by applicable law, we provide Scudio as available, without promising uninterrupted access or error-free processing. To the extent permitted by law, we are not responsible for indirect losses arising from service interruptions, errors in generated content or how recipients use material you share. These terms do not limit rights, remedies or liability that cannot lawfully be limited."
+        ]
+      }
+    ]
+  }
+}
