@@ -102,7 +102,7 @@ const features = [
   {
     name: "Intelligent document processing",
     description:
-      "Scudio reads supported documents and suggests record details for you to review before saving.",
+      "Scudio reads supported documents, organizes useful details, and keeps the original. Review and correct details when needed.",
   },
   {
     name: "Timeline",

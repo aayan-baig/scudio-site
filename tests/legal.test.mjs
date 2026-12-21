@@ -35,3 +35,14 @@ for (const [name, version] of [["privacy", content.versions.privacyVersion], ["t
     assert.ok(html.includes(`href="/${name}" aria-current="page"`) || html.includes(`aria-current="page" href="/${name}"`));
   });
 }
+
+test("public home preserves operator and legal links without redundant grievance attribution", () => {
+  const html = readFileSync(new URL("../.next/server/app/index.html", import.meta.url), "utf8");
+  const footer = html.match(/<footer\b[\s\S]*?<\/footer>/)?.[0];
+  assert.ok(footer);
+  assert.match(footer, /Scudio is operated under Novoken, an unincorporated brand in India/);
+  assert.doesNotMatch(footer, /Grievance Officer/);
+  for (const path of ["/privacy", "/terms"]) assert.ok(footer.includes(`href="${path}"`));
+  assert.ok(html.includes("https://apps.apple.com/us/app/scudio/id6837644066"));
+  assert.ok(html.includes("https://play.google.com/store/apps/details?id=org.scudio.app"));
+});

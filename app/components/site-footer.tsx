@@ -47,7 +47,6 @@ export function SiteFooter({ currentPath }: SiteFooterProps) {
 
       <p className="operator-note">
         Scudio is operated under Novoken, an unincorporated brand in India.
-        Grievance Officer: Aayan Baig.
       </p>
     </footer>
   );
